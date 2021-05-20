@@ -1,0 +1,4 @@
+- Nội dung: Từ Swift 4.0 trở lên có những gì mới.
+- Mục tiêu: Biết và áp dụng những gì mới của Swift vào dự án
+- Nhiệm vụ: Tìm hiểu, làm slide
+- Bài tập: Ứng dụng vào dự án đang làm, ghi lại đoạn code trước và sau.
