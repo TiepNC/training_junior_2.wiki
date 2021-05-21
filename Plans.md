@@ -107,7 +107,20 @@
 </p>
 </details>
 
-# Lesson 6: Design Pattern
+# Lesson 6: Memory:
+<details><summary>Details</summary>
+<p>
+
+- Nội dung:
+	- Hiểu ARC là gì? Leak memory là gì?
+	- Các nhận biết và phát hiện, ngăn chặn leak memory.
+	- Sử dụng Xcode tools để phát hiện rò rĩ bộ nhớ...
+- Nhiệm vụ: Tìm hiểu, làm slide.
+
+</p>
+</details>
+
+# Lesson 7: Design Pattern
 <details><summary>Details</summary>
 <p>
 
@@ -133,7 +146,7 @@
 </p>
 </details>
 
-# Lesson 7: Working With Data (Data Layer)
+# Lesson 8: Working With Data (Data Layer)
 <details><summary>Details</summary>
 <p>
 
@@ -158,7 +171,7 @@
 </p>
 </details>
 
-# Lesson 8: Design System
+# Lesson 9: Design System
 <details><summary>Details</summary>
 <p>
 
@@ -173,7 +186,7 @@
 </p>
 </details>
 
-# Lesson 9: Control Source Code
+# Lesson 10: Control Source Code
 <details><summary>Details</summary>
 <p>
 
@@ -189,7 +202,7 @@
 </p>
 </details>
 
-# Lesson 10: Final Project
+# Lesson 11: Final Project
 <details><summary>Details</summary>
 <p>
 
@@ -201,15 +214,18 @@
 			- Mentee sẽ thực hiện tạo branch, PR, merge, tạo release như một leader của dự án.
 		- Config Environment: 
 			- Các môi trường: Development, Staging, Production.
+			- Tùy biến dựa vào môi trường: Tên,logo, variables...
 			- Build type: các profiles khác nhau.
-	- Phải áp dụng các kiến thức  đã được học.
+	- Phải áp dụng các kiến thức đã được học.
 	- Source code:
 		- Mô hình: sử dụng MVVM + Clean Architecture
 		- Phải có Base Fonts, Colors, Themes, Localizes
 		- Làm việt với Data Layer bao gồm cả Remote Persistence và Local Persistence.
 		- Sử dụng RxSwift
-		- Code dễ đọc, dễ hiểu, dễ dàng thay đổi, dễ dàng thêm tính năng mới.
+		- Các thành phần trong code dễ dàng thay đổi, dễ dàng thay thế bằng một thứ khác (VD: Về việc gọi API có thể dễ dàng đổi từ URLSession, qua một thư viện nào đó).
 	- Phải làm việc với Google Service
+	- Sử dụng Network Service mình đã xây dựng, tạo framework và đăng lên Cocoapod + Carthage.
+	- Trong quá trình làm ứng dụng sử dụng các công cụ của Xcode Tools.
 
 </p>
 </details>
