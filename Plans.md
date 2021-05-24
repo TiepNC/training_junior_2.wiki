@@ -4,8 +4,8 @@
 
 - Nội dung: Từ Swift 4.0 trở lên có những gì mới.
 - Mục tiêu: Biết và áp dụng những gì mới của Swift vào dự án
-- Nhiệm vụ: Tìm hiểu, làm slide
-- Bài tập: Ứng dụng vào dự án đang làm, ghi lại đoạn code trước và sau.
+- Nhiệm vụ: Tìm hiểu
+- Bài tập: Ghi lại những gì đã tìm hiểu, ứng dụng vào dự án đang làm, ghi lại đoạn code trước và sau.
 
 </p>
 </details>
@@ -21,7 +21,7 @@
 		- Intrinsic content size: Hiểu Intrinsic content size là gì? Biết tại sao label, textfield, button, stack view trên Interface Builder không cần height, nhưng View hoặc subclass của View lại cần height. 
 	- Nhiệm vụ: Tìm hiểu, làm slide, làm demo.
 	- Bài tập: 
-		- Sử dụng Content hugging, Content Compression để giải quyết bài toán trong UI (Design cung cấp sau)
+		- Demo Content hugging, Content Compression 
 		- UITableView bên trong một UIScrollView nhưng chiều dài của UITableView sẽ thay đổi theo kích thước của content size (Sử dụng các kiến thức trên).
 2. Adaptive Layout: 
 	- Nội dung: Tìm hiểu các thành phần bên dưới để tạo UI cho nhiều kích thước màn hình khác nhau.
