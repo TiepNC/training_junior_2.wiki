@@ -155,8 +155,8 @@
 	- Nhiệm vụ: Tìm hiểu
 	- Bài tập: 
 		- Viết một Network Service bằng URLSession và Alamofire.
-		- Biết cách retry connect khi mất mạng
-		- Biết cách làm các task đợi khi Refresh Token và thực hiện sau khi Refresh Token thành công.
+		- Retry request: Xử lý retry request khi có kết nối mạng lại
+		- Refresh Token: Biết cách làm các request phải đợi khi Refresh Token và tiếp tục thực hiện sau khi Refresh Token thành công.
 2. Local Persistence:
 	- Nội dung: Làm việc với Realm và CoreData để lưu trữ dữ liệu.
 	- Nhiệm vụ: Tìm hiểu
